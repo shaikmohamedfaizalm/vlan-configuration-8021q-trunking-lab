@@ -148,29 +148,18 @@ Both same-VLAN connectivity tests were successful.
 
 ## Screenshots
 
-### VLAN Creation
-
-![VLAN Creation](screenshots/01-vlan-creation.png)
-
 ### SW1 VLAN Verification
 
-![SW1 VLAN Verification](screenshots/02-sw1-vlan-verification.png)
+![SW1 VLAN Verification](screenshots/SW1_VLANS.png.)
 
 ### SW2 VLAN Verification
 
-![SW2 VLAN Verification](screenshots/03-sw2-vlan-verification.png)
+![SW2 VLAN Verification](screenshots/SW2_VLANS.png)
 
 ### Trunk Verification
 
-![Trunk Verification](screenshots/04-sw1-trunk-verification.png)
+![Trunk Verification](screenshots/SW1_TRUNK.png)
 
-### HR Connectivity
-
-![HR Connectivity](screenshots/06-hr-pc-connectivity.png)
-
-### SALES Connectivity
-
-![SALES Connectivity](screenshots/07-sales-pc-connectivity.png)
 
 ## Learning Outcomes
 
